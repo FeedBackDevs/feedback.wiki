@@ -1,5 +1,3 @@
-# FeedBack project coding standards
-
 Indentation: tabs  
 Functions/methods: PascalCase  
 Variables: camelCase  
