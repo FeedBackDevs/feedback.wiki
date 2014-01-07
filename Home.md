@@ -1,8 +1,8 @@
 Welcome to the FeedBack wiki!
 
 Hacking on FeedBack:  
-[Setup dev environment](Dev Environment)  
-[Coding standard](Coding Standard)  
+[Setup dev environment](wiki/Dev-Environment)  
+[Coding standard](wiki/Coding-Standard)  
 
 Game Design:  
-[Design Document](Design)  
+[Design Document](wiki/Design)  
