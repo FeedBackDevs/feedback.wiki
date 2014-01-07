@@ -1,8 +1,11 @@
 Welcome to the FeedBack wiki!
 
-Hacking on FeedBack:  
+**Discussion forum:**  
+[feedback-dev](https://groups.google.com/forum/#!forum/feedback-dev) on googlegroups  
+
+**Hacking on FeedBack:**  
 [Setup dev environment](wiki/Dev-Environment)  
 [Coding standard](wiki/Coding-Standard)  
 
-Game Design:  
-[Design Document](wiki/Design)  
+**Game Design:**  
+[Design document](wiki/Design)  
