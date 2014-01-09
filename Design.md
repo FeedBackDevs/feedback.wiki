@@ -12,6 +12,7 @@ No priorities are assigned.
   * Game options
     * Controller/input device configuration
     * Theme selection/settings
+    * Synchronisation, latency adjustments
   * Access song library web service, download new songs
   * Song selection...
     * Filter songs in various ways
@@ -19,7 +20,7 @@ No priorities are assigned.
   * Choose play modes?
     * Free-play (many players playing together)
     * Competitive mode (many players playing the same parts competitively)
-    * Mission mode?
+    * Story/mission mode?
 * Gameplay
   * Load/play/synchronise music
   * Synchronisation/latency compensation
