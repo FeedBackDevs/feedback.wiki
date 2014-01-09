@@ -10,5 +10,4 @@ Functions like this:
 >     }
 
 Please trim whitespace from ends of lines.
-
 ![Analytics](https://ga-beacon.appspot.com/UA-46856606-1/feedback/codestandard?pixel)
