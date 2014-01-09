@@ -29,5 +29,4 @@ Please report any issues encountered so we can resolve them, or update this guid
 * Clone fuji: `$ git clone git@github.com:TurkeyMan/fuji.git`
 * Clone feedback: `$ git clone git@github.com:FeedBackDevs/feedback.git`
 * ... incomplete! >_<
-
 ![Analytics](https://ga-beacon.appspot.com/UA-46856606-1/feedback/wiki?pixel)
