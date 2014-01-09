@@ -33,6 +33,7 @@ No priorities are assigned.
     * How to theme/skin these?
   * Background rendering...
     * Static image, bundled with songs?
+    * Video clip? (if the song has one...)
     * Psychedelic visualisations... Milkdrop or something?
     * Full 3D environment (much later... requires lots of art, animation, scene management)
   * Pause/options menu
