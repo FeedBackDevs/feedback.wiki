@@ -9,3 +9,5 @@ Welcome to the FeedBack wiki!
 
 **Game Design:**  
 [Design document](wiki/Design)  
+
+![Analytics](https://ga-beacon.appspot.com/UA-46856606-1/feedback/wiki?pixel)
