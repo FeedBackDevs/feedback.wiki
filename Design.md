@@ -41,3 +41,5 @@ No priorities are assigned.
   * Support players joining/leaving the game during gameplay? (good party feature)
 * Editor
   * No reason not to include an editor of similar style to the original FeedBack
+
+![Analytics](https://ga-beacon.appspot.com/UA-46856606-1/feedback/design?pixel)
