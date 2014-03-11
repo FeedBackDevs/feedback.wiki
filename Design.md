@@ -26,6 +26,7 @@ No priorities are assigned.
   * Synchronisation/latency compensation
   * Parse input, track scores
     * Many instrument types
+    * Live audio input analysis (vocals etc.). To MIDI?
     * Are there distinctions between Guitar Hero and Rock Band that people will care about?
   * Dynamic screen layout, give the most screen space to the instruments present in play (multiplayer)
   * Note track rendering
