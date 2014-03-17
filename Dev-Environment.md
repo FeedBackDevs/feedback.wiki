@@ -34,7 +34,12 @@ Please report any issues encountered so we can resolve them, or update this guid
 * Some libs... (todo: list to come)
 
 ##### Instructions:
-* Clone fuji: `$ git clone git@github.com:TurkeyMan/fuji.git`
-* Clone feedback: `$ git clone git@github.com:FeedBackDevs/feedback.git`
-* ... incomplete! >_<
+* Clone fuji: `git clone git@github.com:TurkeyMan/fuji.git`
+* Clone feedback: `git clone git@github.com:FeedBackDevs/feedback.git`
+* Move to the feedback dir: `cd feedback`
+* Generate the makefile: `./create_project.sh`, select 'GNU Makefile'
+* `make` and run `./FeedBack_Debug`
+
+I'll bet that didn't work... please let me know what went wrong? :)
+
 ![Analytics](https://ga-beacon.appspot.com/UA-46856606-1/feedback/wiki?pixel)
