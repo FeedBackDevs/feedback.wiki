@@ -9,6 +9,7 @@ No priorities are assigned.
   * Profile management: players can 'login', keep a profile
   * Player instrument selection
     * Present available/configured instruments, players can select from instruments
+    * Players may assign themselves multiple instruments; ie, instrument + vox, or Geddy Lee might want bass + keyboard + vox ;)
   * Game options
     * Controller/input device configuration
     * Theme selection/settings
