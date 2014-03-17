@@ -17,15 +17,13 @@ Note: Confirm that your DXSDK path is correct.
 
 I use VS2010, which seems to work fine. I have also tested VS2012 and VS2013, which both worked fine too.
 
-VS2012/VS2013 note: The solution dependencies don't seem to be created properly; open the solution -> right click solution -> 'Project Dependencies...' -> configure FeedBack to depend on Fuji and FujiD.
-
 ##### Instructions:
 * Clone fuji: `workspace\> git clone git@github.com:TurkeyMan/fuji.git`
 * Clone feedback: `workspace\> git clone git@github.com:FeedBackDevs/feedback.git`
 * Generate the project file by running `create_project.bat` in the feedback root
-* Open the .sln, build...
-
+* [VS2012/VS2013 only]: The solution dependencies don't seem to be created properly; open the solution -> right click solution -> 'Project Dependencies...' -> configure FeedBack to depend on Fuji and FujiD.
 It all worked flawlessly right? ;)
+* Open the .sln, build... run.
 
 Please report any issues encountered so we can resolve them, or update this guide.
 
