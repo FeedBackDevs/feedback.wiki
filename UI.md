@@ -20,7 +20,7 @@ A short example of the FeedBack UI file that shows a confirmation dialog box:
 There are various element types which represent different 'widgets'.  
 Widgets offer different functionality; text, buttons, images, etc. There are also layout widgets, which may contain child widgets, and manage layout of their children.
 
-Please refer to the [UI xml reference](wiki/UI-Reference) for detailed information about UI widget types.
+Please refer to the [UI xml reference](UI-Reference) for detailed information about UI widget types.
 
 ###Building UI###
 ...write me...
