@@ -2,7 +2,7 @@
 FeedBack UI is built with xml files structured similar to html.
 
 A short example of the FeedBack UI file that shows a confirmation dialog box:
-```
+```xml
 <?xml version="1.0" encoding="utf-8"?>
 <Frame align="center" size="480,320" background_image="background-image">
 	<LinearLayout align="center" orientation="vertical">
