@@ -67,7 +67,7 @@ Attributes:
 * **`button_state`**
 * **`style_pressed`**
 * **`style_selected`**
-* **`onClicked`**
+* **`onClick`**
 
 ---
 ####`<Layout>`####
