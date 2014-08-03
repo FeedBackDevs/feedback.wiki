@@ -1,6 +1,15 @@
 ##Widget Reference##
 
-Here is a reference for the existing widgets.
+Here is a reference for the existing UI elements.
+
+---
+####`<Script>`####
+
+Load an external script file.
+The language is assumed to be Lua for the time being.
+
+Attributes:
+* **`src`** - Path to script source, relative to the ui file.
 
 ---
 ####`<Widget>`####
@@ -27,7 +36,7 @@ Attributes:
 * **`size`**
 * **`style`**
 * **`style_disabled`**
-* **`visible`**
+* **`visibility`**
 * **`weight`**
 * **`width`**
 * **`zDepth`**
