@@ -30,7 +30,7 @@ Please report any issues encountered so we can resolve them, or update this guid
 
 ##### Prerequisites:
 * [DMD](http://dlang.org/download.html)
-* Some libs: `sudo apt-get install build-essential libpng12-dev libjpeg8-dev libjpeg-turbo8-dev libopenal-dev libmad0-dev libogg-dev libvorbis-dev libassimp-dev`
+* Some libs: `sudo apt-get install build-essential libpng12-dev libjpeg8-dev libjpeg-turbo8-dev libopenal-dev libmad0-dev libogg-dev libvorbis-dev libassimp-dev liblua5.1-0-dev`
 (Did I miss any? Please report packages that I forgot so I can update this guide)
 
 ##### Instructions:
