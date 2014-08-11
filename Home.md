@@ -4,6 +4,7 @@ Welcome to the FeedBack wiki!
 [feedback-dev](https://groups.google.com/forum/#!forum/feedback-dev) on googlegroups  
 
 **Contributing to FeedBack**  
+[FeedBack WIP/Todo board](https://trello.com/b/Nt0lGzZT/todo)  
 [Design document](wiki/Design)  
 [Data Layout](wiki/Data-Layout)  
 [Building UI](wiki/UI)  
