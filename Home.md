@@ -4,7 +4,7 @@ Welcome to the FeedBack wiki!
 [feedback-dev](https://groups.google.com/forum/#!forum/feedback-dev) on googlegroups  
 
 **Contributing to FeedBack**  
-[Design document](wiki/Design)
+[Design document](wiki/Design)  
 [Data Layout](wiki/Data-Layout)  
 [Building UI](wiki/UI)  
 [UI xml reference](wiki/UI-Reference)  
