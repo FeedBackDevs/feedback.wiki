@@ -1,6 +1,6 @@
-Indentation: tabs  
-Srtucts/classes: PascalCase
-Functions/methods: cascalCase  
+Indentation: tabs, width=4  
+Srtucts/classes/enums: PascalCase  
+Functions/methods: camelCase  
 Variables: camelCase  
 Pointers: pMyPointer  
 
@@ -17,5 +17,5 @@ Statements like this:
 >     }
 
 Please trim whitespace from ends of lines.  
-File should end with a newline.
+Files should end with a newline.
 ![Analytics](https://ga-beacon.appspot.com/UA-46856606-1/feedback/codestandard?pixel)
