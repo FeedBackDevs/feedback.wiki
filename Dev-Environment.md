@@ -30,15 +30,12 @@ Please report any issues encountered so we can resolve them, or update this guid
 
 ##### Prerequisites:
 * [DMD](http://dlang.org/download.html)
-* Some libs: `sudo apt-get install build-essential libpng12-dev libjpeg8-dev libjpeg-turbo8-dev libopenal-dev libmad0-dev libogg-dev libvorbis-dev libassimp-dev liblua5.1-0-dev`
-(Did I miss any? Please report packages that I forgot so I can update this guide)
+* Some libs: `sudo apt-get install build-essential libxxf86vm-dev libpng12-dev libjpeg8-dev libjpeg-turbo8-dev libopenal-dev libmad0-dev libogg-dev libvorbis-dev libassimp-dev liblua5.1-0-dev`
 
 ##### Instructions:
 * Clone feedback: `git clone --recursive https://github.com/FeedBackDevs/feedback.git`
 * Move to the feedback dir: `cd feedback`
 * Generate the makefile: `./create_project.sh`, select 'GNU Makefile'
 * `make` and run `./FeedBack_Debug`
-
-I'll bet that didn't work... please let me know what went wrong? :)
 
 ![Analytics](https://ga-beacon.appspot.com/UA-46856606-1/feedback/wiki?pixel)
