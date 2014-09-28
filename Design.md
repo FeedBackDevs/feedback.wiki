@@ -43,4 +43,21 @@ No priorities are assigned.
   * Support players joining/leaving the game during gameplay? (good party feature)
 * Editor
   * No reason not to include an editor of similar style to the original FeedBack
+
+---
+Player UI mechanics:
+Concepts: Players, Devices, Parts
+
+1: Player signs in  
+Player may sign in by pressing the start button on a personal 'menu control' device (ie, a controller with directions; gamepad, guitar/drums controller, dance mat, etc.), or using the keyboard as a universal menu controller.  
+A 'Player' is created, associated with their personal input device, or no association (falling back to keyboard in turns).
+
+On sign in:  
+Players nominate a profile, then associate from the list of recognised input devices (may be controllers, mics, midi devices, etc) any number of 'Device's with their 'Player'.
+
+When selecting songs:  
+Players are associated with Devices, and as such, UI can represent whether the player has any playable parts in the selected song.  
+Upon song selection, an options menu may be presented to choose a specific part to play with each of the players associated input devices. Selection would be remembered for consecutive songs.  
+Players with personal menu input devices can configure their play options in realtime, players with no personal menu input device will be required to configure their options in turn using the master keyboard.
+
 ![Analytics](https://ga-beacon.appspot.com/UA-46856606-1/feedback/design?pixel)
