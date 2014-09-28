@@ -53,7 +53,7 @@ Player may sign in by pressing the start button on a personal 'menu control' dev
 A 'Player' is created, associated with their personal input device, or no association (falling back to keyboard in turns).
 
 On sign in:  
-Players nominate a profile, then associate from the list of recognised input devices (may be controllers, mics, midi devices, etc) any number of 'Device's with their 'Player'.
+Players nominate a profile, then associate from the list of configured input devices (may be controllers, mics, midi devices, etc) any number of 'Device's with their 'Player'.
 
 When selecting songs:  
 Players are associated with Devices, and as such, UI can represent whether the player has any playable parts in the selected song.  
