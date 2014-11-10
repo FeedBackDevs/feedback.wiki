@@ -1,3 +1,6 @@
+Consider installing the EditorConfig plugin for your favourite editor: http://editorconfig.org  
+It will configure some editor formatting settings automatically for files relative to specific projects.
+
 Indentation: tabs, width=4  
 Srtucts/classes/enums: PascalCase  
 Functions/methods: camelCase  
