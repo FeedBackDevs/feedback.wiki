@@ -21,7 +21,7 @@ The outline of a .chart is as follows:
   ...global events...
  </events>
  <parts>
-  <part name="LeadGuitar">
+  <part name="leadguitar">
    <events>
     ...track events...
    </events>
