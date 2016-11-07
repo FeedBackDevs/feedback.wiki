@@ -8,13 +8,13 @@ Variables: camelCase
 Pointers: pMyPointer  
 
 Functions like this:
->     void func()
+>     void func(int arg, float arg2)
 >     {
 >         body...
 >     }
 
 Statements like this:
->     if(!thing)
+>     for (int i = 0; i < 10; ++i)
 >     {
 >         body...
 >     }
