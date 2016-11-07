@@ -37,3 +37,13 @@ The outline of a .chart is as follows:
  </parts>
 </chart>
 ```
+
+`<part name="type">` defines the part type, which are instrument-specific, and affect how the events in the tracks are interpreted.
+Part names that exist currently are:
+- `leadguitar`, `rhythmguitar`, `bass` - Parts for standard GH/RB guitar controllers.
+- `drums` - General drum parts; can be played by GH/RB drum controllers, or MIDI based drum kits.
+- `keyboard`, `realkeyboard` - Analogous to RB's '5 keys' and 'Pro'/full MIDI keyboard parts.
+- `realleadguitar`, `realrhythmguitar`, `realbass` - Full-notation parts for real guitar/bass instruments.
+- `vocals` - Vocal parts for microphones.
+- `dance` - Parts for dance controllers (Ie, Dance Dance Revolution/Pump It Up).
+- `beatmania` - Parts for BeatMania controllers.
