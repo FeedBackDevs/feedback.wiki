@@ -25,9 +25,9 @@ The outline of a .chart is as follows:
    <events>
     ...track events...
    </events>
-   <variation name="PART GUITAR">
+   <variation>
     <hasCoopMarkers>true</hasCoopMarkers>
-    <difficulty meter="0" name="Easy">
+    <difficulty level="Easy" meter="0">
      <sequence>
       ...note sequence events...
      </sequence>
