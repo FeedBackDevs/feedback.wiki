@@ -62,14 +62,14 @@ Part names that exist currently are:
 
 Variations may also have types, for instance `<variation type="rb-drums">`. Some instruments have a high degree of variability, in which case it is possible to chart out multiple versions of tracks that suit different variations of the instruments.  
 The instruments that have variation types are:
-- `drums` variations are:
+- `drums` variations:
   - `rb-drums` - Standard 4-pad Rock Band drums.
   - `gh-drums` - Standard 3-pad + 2-cymbal Guitar Hero drums.
   - `pro-drums` - Rock Band 'pro' drums, 4-pads + 3-cymbals.
   - `real-drums` - For full MIDI drum kits, with 4-pads, 3-cymbals, and a separate hi-hat.
   - `real-drums-2c` - A variation of `real-drums` for MIDI kits that only have 2 cymbals + hi-hat.
-- `dance` variations are:
-  - `dance-single`, `dance-double`, `dance-couple" - Standard 4-panel DDR tracks.
+- `dance` variations:
+  - `dance-single`, `dance-double`, `dance-couple` - Standard 4-panel DDR tracks.
   - `dance-solo` - DDR 'solo' tracks, which have 6 panels (additional up-left and up-right panels).
   - `pump-single`, `pump-double`, `pump-couple` - 'Pump It Up' 5-pad tracks (diagonals + center).
   - `dance-8pad-single`, `dance-8pad-double` - 8-panel dance mat tracks.
@@ -87,7 +87,7 @@ The list of events found in the `<sync>` section are:
 - `B nnn[.nnn]` - BPM change, `nnn` is the number of milliseconds per beat (may not be an integer). To calculate the BPM, use `bpm = 60000/nnn`.
 - `A` - Places an anchor at the current offset. Anchor's are used when editing to automate BPM changes between anchor points. They have no in-game effect.
 - `F nnn[.nnn]` - Freeze for `nnn` milliseconds.
-- `TS n/d` - Time signature, `n` is the numerator, `d` is the denominator.
+- `TS n/d` - Time signature. `n` is the numerator, `d` is the denominator.
 
 Events that may only appear in note tracks:
 - `N key [f##] [l##]` - Gameplay note. `key` is the key to trigger relative to the instrument type. `f##` is an optional 'flags' field, which stores additional details relating to the note. `l##` is an optional length for hold notes, in ticks.
@@ -103,4 +103,4 @@ The remaining event types are usually found in part `<event>` tracks, but may al
 - `NP i` - Neck Position. Songs without a 'real guitar' part may specify neck position events for the player animations.
 - ``I `effect` `` - Lighting event. Trigger a named lighting effect.
 - ``DC `cut_name` `` - Directed cut. Triggers a directed camera cut.
-- `M s n v [l##]` - MIDI event. `s` is the status byte, `n` is the midi note, `v` is the velocity byte, `l##` is an optional length for the event, in ticks. Midi events of the pattern note-down (90h) followed by a note-up (80h) will be re-interpreted as a single note-down event with a given length in ticks.
+- `M s n v [l##]` - MIDI event. `s` is the status byte (in hex), `n` is the midi note, `v` is the velocity byte, `l##` is an optional length for the event, in ticks. Midi events of the pattern note-down (90h) followed by a note-up (80h) will be re-interpreted as a single note-down event with a given length in ticks.
